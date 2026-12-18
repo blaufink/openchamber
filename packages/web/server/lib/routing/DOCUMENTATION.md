@@ -461,7 +461,7 @@ Classification providers:
   `jev.js` is the same for every source. Both answer 401 without a key
   (checked 2026-09-27); a paid call is not verified live yet.
 - `gemini`: Google's Decisions API,
-  `generativelanguage.googleapis.com/v1beta/decisions` as `gemini-decision-1`,
+  `generativelanguage.googleapis.com/v1beta/decisions` as `gemini-decision-2`,
   billed to the Google account behind the key. On Google's free tier Google may
   use what it receives to improve its products (Gemini API terms, "Unpaid
   Services", checked 2026-11-14), which the option and the docs page say. It is

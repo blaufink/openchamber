@@ -490,7 +490,7 @@ describe('jev endpoint', () => {
     expect(gemini.headers['x-goog-api-key']).toBe('g-secret');
     expect(gemini.headers.authorization).toBeUndefined();
     expect(gemini.headers['x-opencode-client']).toBeUndefined();
-    expect(gemini.body).toEqual({ input: '"x"', questions: {}, model: 'gemini-decision-1' });
+    expect(gemini.body).toEqual({ input: '"x"', questions: {}, model: 'gemini-decision-2' });
   });
 
   it('sends a custom endpoint its own URL and model, with the key as a bearer only when one is saved', async () => {
